@@ -1,4 +1,4 @@
-# Subtract
+# Subtract  **[Live Demo](https://hoomanxo.github.io/subtract/)**
 
 Track your subscriptions without linking your bank. No account, and your data stays in your browser.
 
